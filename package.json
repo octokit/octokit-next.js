@@ -287,7 +287,7 @@
     "packages/*"
   ],
   "engines": {
-    "node": ">= 20",
+    "node": ">= 24",
     "npm": ">=7.17.0"
   },
   "publishConfig": {
